@@ -1,0 +1,35 @@
+{
+  "name": "streetwise-campus-trade-market-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for StreetWise Campus Trade Market - A marketplace for Ghanaian university students",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "build": "echo 'No build step needed for static site'",
+    "deploy": "netlify deploy --prod --dir ."
+  },
+  "keywords": [
+    "campus",
+    "marketplace",
+    "ghana",
+    "university",
+    "students",
+    "trade",
+    "pwa"
+  ],
+  "author": "StreetWise Campus Trade Market Team",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "netlify-cli": "^17.10.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/streetwise-campus/frontend.git"
+  },
+  "homepage": "https://streetwise-campus.netlify.app"
+}
